@@ -1,0 +1,37 @@
+site_name: Dariusz Klimkiewicz | Portfolio
+site_description: Zarządzanie operacyjne, Data Science, AI i architektura systemów
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: pl
+
+  palette:
+    scheme: default
+    primary: blue grey
+    accent: blue
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+
+nav:
+  - Profil zawodowy: index.md
+  - Metodyka: metodyka.md
+  - Kompetencje: kompetencje.md
+  - Projekty:
+      - Forecast & Sprzedaż: projekty/forecast_sprzedaz.md
+      - Magazyn kręgów: projekty/magazyn_kregow.md
+      - HSE Care Ecosystem: projekty/hse.md
+      - Aplikacja urlopowa: projekty/urlopy.md
+      - Halfmarathon AI: projekty/halfmarathon.md
+      - SMART LEARN: projekty/smart_learn.md
+
+copyright: Copyright &copy; 2026 Dariusz Klimkiewicz
