@@ -9,8 +9,8 @@ theme:
 
   palette:
     scheme: default
-    primary: blue grey
-    accent: blue
+    primary: custom
+    accent: teal
 
   font:
     text: Roboto
@@ -21,6 +21,17 @@ theme:
     - navigation.sections
     - navigation.top
     - navigation.indexes
+    - navigation.footer
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/portfolio.css
 
 nav:
   - Profil zawodowy: index.md
