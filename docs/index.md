@@ -12,9 +12,19 @@ hide:
 
 # Dariusz Klimkiewicz
 
-**Zarządzanie operacyjne · Data Science · AI · Architektura systemów**
+**Zarządzanie operacyjne · Rozwiązania biznesowe · Data Science & AI**
+
+<div class="hero-contact" markdown="1">
+
+[:material-github:](https://github.com/DariuszKlimkiewicz "GitHub") [:material-linkedin:](https://www.linkedin.com/in/dariusz-klimkiewicz-a3045272/ "LinkedIn") [:material-email-outline:](mailto:dariusz.klimkiewicz@gmail.com "E-mail")
 
 </div>
+
+</div>
+
+<div class="portfolio-dashboard" markdown="1">
+
+<div class="dashboard-projects" markdown="1">
 
 ## Projekty
 
@@ -32,7 +42,7 @@ hide:
 
     <span class="tech-chip" style="--tech:#3776ab">:simple-python: Python</span> <span class="tech-chip" style="--tech:#1686b0">:simple-sqlite: SQLite</span> <span class="tech-chip" style="--tech:#bd8700">:material-chart-box: Power BI</span> <span class="tech-chip" style="--tech:#217346">:material-file-excel: Excel</span>
 
-    [Zobacz projekt →](projekty/forecast_sprzedaz.md)
+    [Zobacz projekt](projekty/forecast_sprzedaz.md)
 
 -   <img src="assets/portfolio/magazyn.webp" class="project-illustration" alt="Ilustracja projektu">
 
@@ -46,7 +56,7 @@ hide:
 
     <span class="tech-chip" style="--tech:#3776ab">:simple-python: Python</span> <span class="tech-chip" style="--tech:#45308a">:simple-pandas: Pandas</span> <span class="tech-chip" style="--tech:#b64b36">:material-robot-outline: CrewAI</span>
 
-    [Zobacz projekt →](projekty/magazyn_kregow.md)
+    [Zobacz projekt](projekty/magazyn_kregow.md)
 
 -   <img src="assets/portfolio/hse.webp" class="project-illustration" alt="Ilustracja projektu">
 
@@ -60,7 +70,7 @@ hide:
 
     <span class="tech-chip" style="--tech:#3776ab">:simple-python: Python</span> <span class="tech-chip" style="--tech:#263d39">:material-brain: OpenAI API</span> <span class="tech-chip" style="--tech:#6255c5">:material-code-braces: Codex</span>
 
-    [Zobacz projekt →](projekty/hse.md)
+    [Zobacz projekt](projekty/hse.md)
 
 -   <img src="assets/portfolio/urlopy.webp" class="project-illustration" alt="Ilustracja projektu">
 
@@ -74,7 +84,7 @@ hide:
 
     <span class="tech-chip" style="--tech:#3776ab">:simple-python: Python</span> <span class="tech-chip" style="--tech:#1686b0">:simple-sqlite: SQLite</span> <span class="tech-chip" style="--tech:#ff4b4b">:simple-streamlit: Streamlit</span>
 
-    [Zobacz projekt →](projekty/urlopy.md)
+    [Zobacz projekt](projekty/urlopy.md)
 
 -   <img src="assets/portfolio/halfmarathon.webp" class="project-illustration" alt="Ilustracja projektu">
 
@@ -88,7 +98,7 @@ hide:
 
     <span class="tech-chip" style="--tech:#087eab">:material-chart-scatter-plot: PyCaret</span> <span class="tech-chip" style="--tech:#263d39">:material-brain: OpenAI API</span> <span class="tech-chip" style="--tech:#ff4b4b">:simple-streamlit: Streamlit</span>
 
-    [Zobacz projekt →](projekty/halfmarathon.md)
+    [Zobacz projekt](projekty/halfmarathon.md)
 
 -   <img src="assets/portfolio/smart_learn.webp" class="project-illustration" alt="Ilustracja projektu">
 
@@ -102,21 +112,17 @@ hide:
 
     <span class="tech-chip" style="--tech:#4355a5">:material-notebook-outline: NotebookLM</span> <span class="tech-chip" style="--tech:#5479d5">:material-creation: Gemini</span>
 
-    [Zobacz projekt →](projekty/smart_learn.md)
+    [Zobacz projekt](projekty/smart_learn.md)
 
 </div>
 
-## Transfer doświadczeń między projektami
+</div>
 
-Nie wszystkie projekty trafiają do bezpośredniego wdrożenia. Wypracowane rozwiązania, doświadczenia i metody pracy wykorzystuję jednak w kolejnych przedsięwzięciach.
+<div class="dashboard-ecosystem" markdown="1">
 
-- **HSE → Forecast & Sprzedaż:** wykorzystanie Codex i doświadczeń projektowych.
-- **Half Marathon → Forecast & Sprzedaż:** doświadczenia z predykcją jako podstawa planowanego wykorzystania ML.
-- **Aplikacja urlopowa → Forecast & Sprzedaż:** potencjalne rozszerzenie o dostępność i kompetencje pracowników.
+<div class="ecosystem-left" markdown="1">
 
-## Ekosystem technologiczny
-
-<div class="grid cards" markdown>
+<div class="grid cards ecosystem-grid" markdown="1">
 
 -   :material-database: **Dane i analityka**
 
@@ -125,6 +131,14 @@ Nie wszystkie projekty trafiają do bezpośredniego wdrożenia. Wypracowane rozw
 -   :material-brain: **Data Science i AI**
 
     <span class="tech-chip" style="--tech:#087eab">:material-chart-scatter-plot: PyCaret</span> <span class="tech-chip" style="--tech:#263d39">:material-brain: OpenAI API</span> <span class="tech-chip" style="--tech:#16816c">:material-brain: ChatGPT</span> <span class="tech-chip" style="--tech:#6255c5">:material-code-braces: Codex</span> <span class="tech-chip" style="--tech:#aa4b83">:material-chart-timeline-variant: Langfuse</span> <span class="tech-chip" style="--tech:#b64b36">:material-robot-outline: CrewAI</span> <span class="tech-chip" style="--tech:#4355a5">:material-notebook-outline: NotebookLM</span>
+
+</div>
+
+</div>
+
+<div class="ecosystem-right" markdown="1">
+
+<div class="grid cards ecosystem-grid" markdown="1">
 
 -   :material-application: **Aplikacje i środowiska**
 
@@ -135,6 +149,28 @@ Nie wszystkie projekty trafiają do bezpośredniego wdrożenia. Wypracowane rozw
     <span class="tech-chip" style="--tech:#f05032">:simple-git: Git</span> <span class="tech-chip" style="--tech:#24292f">:simple-github: GitHub</span> <span class="tech-chip" style="--tech:#0079bf">:simple-trello: Trello</span> <span class="tech-chip" style="--tech:#087f82">:material-book-open-page-variant: MkDocs</span>
 
 </div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="portfolio-bottom" markdown="1">
+
+<div class="portfolio-panel" markdown="1">
+
+## Transfer doświadczeń między projektami
+
+Nie wszystkie projekty trafiają do bezpośredniego wdrożenia. Wypracowane rozwiązania, doświadczenia i metody pracy wykorzystuję jednak w kolejnych przedsięwzięciach.
+
+- **HSE → Forecast & Sprzedaż:** wykorzystanie Codex i doświadczeń projektowych.
+- **Half Marathon → Forecast & Sprzedaż:** doświadczenia z predykcją jako podstawa planowanego wykorzystania ML.
+- **Aplikacja urlopowa → Forecast & Sprzedaż:** potencjalne rozszerzenie o dostępność i kompetencje pracowników.
+
+</div>
+
+<div class="portfolio-panel" markdown="1">
 
 ## Wartość, którą wnoszę do organizacji
 
@@ -153,10 +189,8 @@ Moje podejście opiera się na trzech wzajemnie uzupełniających się filarach:
 
 Technologia nie jest dla mnie celem samym w sobie. Jej wartość wynika z problemów, które pozwala rozwiązać, oraz rezultatów, które organizacja może dzięki niej osiągnąć.
 
----
-## Kontakt i linki
+</div>
 
-[:material-github: GitHub](https://github.com/DariuszKlimkiewicz)
-
+</div>
 
 </div>
