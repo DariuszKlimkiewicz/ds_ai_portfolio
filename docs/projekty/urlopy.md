@@ -32,29 +32,18 @@ Model danych obejmuje pracowników, ich przynależność organizacyjną, wnioski
 
 ## 4. Technologie i wykorzystanie AI
 
-  -------------------------------------------------------------------------------------------------------------
-  Technologia                         Zastosowanie w projekcie
-  ----------------------------------- -------------------------------------------------------------------------
-  Python                              Logika biznesowa, przetwarzanie danych i obsługa aplikacji.
-
-  Streamlit                           Formularze, panele użytkowników, dashboardy i nawigacja.
-
-  SQLite / SQL                        Przechowywanie i odczyt danych operacyjnych oraz historycznych.
-
-  Pandas                              Agregacja danych, wskaźniki i przygotowanie zbiorów analitycznych.
-
-  Matplotlib                          Wizualizacja danych i trendów absencji.
-
-  CSV                                 Dane pomocnicze i przygotowanie zbiorów do prognozowania.
-
-  VS Code                             Implementacja i uruchamianie aplikacji.
-
-  Git / GitHub                        Wersjonowanie kodu.
-
-  Trello / MkDocs                     Organizacja prac i dokumentacja projektu.
-
-  ChatGPT                             Wsparcie projektowania, implementacji, analizy błędów i dokumentowania.
-  -------------------------------------------------------------------------------------------------------------
+| Technologia | Zastosowanie w projekcie |
+| --- | --- |
+| Python | Logika biznesowa, przetwarzanie danych i obsługa aplikacji. |
+| Streamlit | Formularze, panele użytkowników, dashboardy i nawigacja. |
+| SQLite / SQL | Przechowywanie i odczyt danych operacyjnych oraz historycznych. |
+| Pandas | Agregacja danych, wskaźniki i przygotowanie zbiorów analitycznych. |
+| Matplotlib | Wizualizacja danych i trendów absencji. |
+| CSV | Dane pomocnicze i przygotowanie zbiorów do prognozowania. |
+| VS Code | Implementacja i uruchamianie aplikacji. |
+| Git / GitHub | Wersjonowanie kodu. |
+| Trello / MkDocs | Organizacja prac i dokumentacja projektu. |
+| ChatGPT | Wsparcie projektowania, implementacji, analizy błędów i dokumentowania. |
 
 Zastosowana logika obejmuje deterministyczne reguły kontroli limitów urlopowych, kolizji terminów i obsługi decyzji oraz agregacje historycznych danych o absencji. Python integruje warstwę danych z interfejsem i analityką.
 
@@ -90,16 +79,10 @@ Docelowy rozwój obejmuje model prognozowania absencji, ocenę jego trafności, 
 
 ## 8. Dowody kompetencji
 
-  ----------------------------------------------------------------------------------------------------------------------------------
-  Kompetencja                            Konkretny dowód jej zastosowania
-  -------------------------------------- -------------------------------------------------------------------------------------------
-  Modelowanie procesów HR                Przełożenie obiegu wniosku urlopowego na działający proces cyfrowy.
-
-  Projektowanie architektury aplikacji   Rozdzielenie interfejsu, logiki biznesowej i dostępu do danych.
-
-  Analityka operacyjna                   Dashboardy absencji, sezonowości i dostępności zespołów.
-
-  Przygotowanie danych do DS             Zbiór historyczny absencji obejmujący trzy i pół roku.
-
-  Iteracyjny rozwój produktu z AI        Implementacja i ręczna weryfikacja kolejnych funkcjonalności oraz stabilizacja nawigacji.
-  ----------------------------------------------------------------------------------------------------------------------------------
+| Kompetencja | Konkretny dowód jej zastosowania |
+| --- | --- |
+| Modelowanie procesów HR | Przełożenie obiegu wniosku urlopowego na działający proces cyfrowy. |
+| Projektowanie architektury aplikacji | Rozdzielenie interfejsu, logiki biznesowej i dostępu do danych. |
+| Analityka operacyjna | Dashboardy absencji, sezonowości i dostępności zespołów. |
+| Przygotowanie danych do DS | Zbiór historyczny absencji obejmujący trzy i pół roku. |
+| Iteracyjny rozwój produktu z AI | Implementacja i ręczna weryfikacja kolejnych funkcjonalności oraz stabilizacja nawigacji. |
