@@ -190,3 +190,43 @@
     margin-top: auto;
     padding-top: .8rem;
 }
+/* v1.3 – project dashboard only */
+.md-main:has(.portfolio-project) {background:linear-gradient(145deg,#edf4fa,#f8fbfd 55%,#e7f2f3);}
+.md-grid:has(.portfolio-project) {max-width:100rem;}
+.portfolio-project h1 {color:#14283e;font-weight:750;margin-bottom:.6rem;}
+.portfolio-project .project-result {background:#e2f4ee;border:1px solid #b9d8d0;border-left:4px solid #087f82;border-radius:.65rem;padding:.5rem 1rem;margin:1rem 0;}
+.portfolio-project .project-result p {margin:.35rem 0;}
+.portfolio-project .project-overview {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr) minmax(0,1fr);gap:.8rem;align-items:stretch;}
+.portfolio-project .project-nav-column {display:grid;grid-template-rows:repeat(3,1fr);gap:.65rem;min-width:0;}
+.portfolio-project a.project-nav-tile {display:flex;flex-direction:column;justify-content:center;gap:.35rem;padding:.85rem;border:1px solid #bfd2e3;border-top:3px solid #638baa;border-radius:.75rem;background:linear-gradient(145deg,#dceaf5,#f5f9fc);color:#14283e;box-shadow:0 4px 15px #14283e0b;}
+.portfolio-project .project-nav-column:last-child a {background:linear-gradient(145deg,#d9ece7,#f5faf8);border-color:#b9d8d0;border-top-color:#57998c;}
+.portfolio-project .project-nav-tile strong {font-size:.9rem;line-height:1.3;}
+.portfolio-project .project-nav-tile span {font-size:.7rem;line-height:1.4;}
+.portfolio-project .tile-more {color:#08777b;font-weight:700;}
+.portfolio-project a.project-nav-tile:hover,.portfolio-project a.project-nav-tile:focus-visible {outline:2px solid #087f82;outline-offset:2px;}
+.portfolio-project .project-map {display:flex;flex-direction:column;justify-content:center;min-width:0;max-width:none;margin:0;padding:.6rem;background:white;border:1px solid #dce5eb;border-radius:.75rem;}
+.portfolio-project .project-map img {width:100%;height:auto;display:block;}
+.portfolio-project .project-map figcaption {font-size:.65rem;color:#426779;margin:.4rem auto;}
+.portfolio-project details.project-detail {border:1px solid #dce5eb;border-radius:.65rem;background:white;box-shadow:none;font-size:.8rem;scroll-margin-top:5rem;}
+.portfolio-project details.project-detail > summary {background:#edf5f7;color:#14283e;font-size:.9rem;}
+.portfolio-project details.project-detail > summary::before {background-color:#087f82;}
+.portfolio-project details.project-detail h2 {font-size:1.15rem;color:#14283e;}
+@media(max-width:900px){.portfolio-project .project-overview {grid-template-columns:repeat(2,minmax(0,1fr));}.portfolio-project .project-map {grid-column:1/-1;grid-row:1;}}
+@media(max-width:500px){.portfolio-project .project-overview {grid-template-columns:1fr;}.portfolio-project .project-nav-column {grid-template-rows:auto;}}
+
+.portfolio-project .project-banner {display:block;width:100%;max-height:6rem;object-fit:cover;border-radius:.65rem;}
+
+/* Compact project header */
+.portfolio-project .project-header {display:grid;grid-template-columns:9rem minmax(0,1fr) auto;align-items:center;gap:1.2rem;padding:.8rem 1rem;margin:0 0 1rem;border:1px solid #dce5eb;border-radius:.85rem;background:linear-gradient(120deg,#fff,#edf5f7);box-shadow:0 7px 22px #18374f14;}
+.portfolio-project .project-header > p {margin:0;}
+.portfolio-project .project-thumb {display:block;width:100%;aspect-ratio:2.1;object-fit:cover;border-radius:.55rem;}
+.portfolio-project .project-heading h1 {margin:0 0 .25rem;font-size:1.65rem;line-height:1.2;}
+.portfolio-project .project-heading p {margin:0;color:#426779;font-size:.85rem;}
+.portfolio-project .project-header-status {border-left:1px solid #c9dce2;padding-left:1.2rem;}
+.portfolio-project .project-header-status p {margin:.2rem 0;font-size:.72rem;color:#426779;}
+.portfolio-project .project-header-status strong {color:#176449;}
+@media(max-width:900px){.portfolio-project .project-header {grid-template-columns:6rem minmax(0,1fr);gap:.65rem;}.portfolio-project .project-header-status {grid-column:2;border:0;padding:0;}}
+@media(max-width:500px){.portfolio-project .project-header {grid-template-columns:4rem minmax(0,1fr);}.portfolio-project .project-heading h1 {font-size:1.15rem;}}
+
+.portfolio-project #mapa-projektu {scroll-margin-top:5rem;}
+.portfolio-project a.project-return {display:block;text-align:right;font-weight:700;color:#08777b;margin-top:1rem;}
